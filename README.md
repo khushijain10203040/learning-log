@@ -38,6 +38,7 @@ Lecture 13: Media Processing & QR Codes
 	• Optimize GIF (10 fps, 480px width with auto-height): ffmpeg -i clip.mp4 -t 2 -vf "fps=10,scale=480:-1" gif3.gif
 	• Generate a basic QR code: qrencode -o test.png "hello"
 	• Generate a QR code for a GitHub URL: qrencode -o repo.png "https://github.com/YOUR-USERNAME/log-lab"
+	* Remove audio from a video (`-an` = disable audio): `ffmpeg -i clip.mp4 -t 5 -an silent_clip.mp4`
 
 3. What Broke & What Fixed It
 
